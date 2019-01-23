@@ -13,22 +13,22 @@
 
 # Frontend Routes
 * `/`
-    + `Home`
+    + `Splash`
 
 * `/login`
-    + `SessionForm`
+    + `SessionForm
 
 * `/signup`
-    + `SessionForm`
+    + `SessionForm
 
-* `/notes` 
-    + `Notes homepage (showing notes list with note 1 default)`
+* `/notes`
+    + `NotesIndex
+        - `NotesIndexItem
 
-* `/notes/:id` 
-    + `Show specific note`
+* `/notebooks`
+    + `NotebooksIndex
+        - `NotebooksIndexItem
 
-* `/notebooks` 
-    + `Show all notebooks`
-
-* `/notebooks/:id` 
-    + `Show specific notebook notes list`
+* `/notes/:noteId`
+    + `NoteShow
+        - `NoteForm
