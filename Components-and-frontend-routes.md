@@ -16,19 +16,18 @@
     + `Splash`
 
 * `/login`
-    + `SessionForm
+    + `SessionForm`
 
 * `/signup`
-    + `SessionForm
+    + `SessionForm`
 
-* `/notes`
-    + `NotesIndex
-        - `NotesIndexItem
+* `/client`
+    + `Client`
 
 * `/notebooks`
-    + `NotebooksIndex
-        - `NotebooksIndexItem
+    + `NotebooksIndex`
+        - `NotebooksIndexItem`
 
-* `/notes/:noteId`
-    + `NoteShow
-        - `NoteForm
+* `/notebooks/:noteId`
+    + `NoteEdit`
+        - `NoteForm`
